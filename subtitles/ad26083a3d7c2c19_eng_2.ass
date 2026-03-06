@@ -1,0 +1,416 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.36,0:00:01.62,Main,Lin Ling,0,0,0,,What is a hero?
+Dialogue: 0,0:00:03.55,0:00:05.69,Main,Lin Ling,0,0,0,,A beam of light in the midst of darkness.
+Dialogue: 0,0:00:10.82,0:00:12.69,Main,Lin Ling,0,0,0,,A savior at the moment of crisis.
+Dialogue: 0,0:00:21.86,0:00:24.97,Main,Lin Ling,0,0,0,,That being of perfection in \Nthe hearts of the people!
+Dialogue: 0,0:00:24.97,0:00:25.82,Main,Lin Ling,0,0,0,,Nice!
+Dialogue: 0,0:00:28.01,0:00:30.42,Main,Lin Ling,0,0,0,,In this era where heroes \Nare forged by trust,
+Dialogue: 0,0:00:31.75,0:00:33.23,Main,Lin Ling,0,0,0,,everyone creates heroes...
+Dialogue: 0,0:00:35.27,0:00:38.01,Main,Lin Ling,0,0,0,,And everyone can become heroes!
+Dialogue: 0,0:00:38.01,0:00:39.25,Main,Boss,0,0,0,,Stop, stop!
+Dialogue: 0,0:00:39.65,0:00:42.98,Main,Boss,0,0,0,,Lin Ling, are you sure you know \Nwho our client is right now?
+Dialogue: 0,0:00:43.47,0:00:45.07,Main,Lin Ling,0,0,0,,The perfect hero, Nice.
+Dialogue: 0,0:00:45.07,0:00:48.57,Main,Boss,0,0,0,,Then why are you spouting nonsense like, \N"Everyone creates heroes, everyone is a hero"?
+Dialogue: 0,0:00:48.57,0:00:51.28,Main,Boss,0,0,0,,We're trying to highlight Nice, Nice, Nice!
+Dialogue: 0,0:00:51.28,0:00:54.02,Main,Lin Ling,0,0,0,,Yes, but... Isn't this what \Nyou usually teach us?
+Dialogue: 0,0:00:54.02,0:00:55.61,Main,Lin Ling,0,0,0,,To use whatever's popular.
+Dialogue: 0,0:00:55.61,0:00:57.82,Main,Lin Ling,0,0,0,,The competition for the number one \Nhero is returning this year,
+Dialogue: 0,0:00:57.82,0:01:00.20,Main,Lin Ling,0,0,0,,so the closing remarks of \Nthis video should be...
+Dialogue: 0,0:01:00.20,0:01:02.82,Main,Lin Ling,0,0,0,,"TO BE HERO X"!
+Dialogue: 0,0:01:02.82,0:01:05.53,Main,Lin Ling,0,0,0,,The "X" here seems at first like \Nthe title for the number one hero,
+Dialogue: 0,0:01:05.53,0:01:11.07,Main,Lin Ling,0,0,0,,but its hidden meaning is actually that even \Nnobodies like me can become heroes—
+Dialogue: 0,0:01:11.07,0:01:14.19,Main,Boss,0,0,0,,Enough! How old are you? \NAre you still playing pretend hero?
+Dialogue: 0,0:01:14.19,0:01:15.86,Main,Lin Ling,0,0,0,,Uh... Maybe—
+Dialogue: 0,0:01:15.86,0:01:18.16,Main,Boss,0,0,0,,No maybes! Look at you!
+Dialogue: 0,0:01:18.16,0:01:20.17,Main,Boss,0,0,0,,What is noteworthy about you?
+Dialogue: 0,0:01:20.17,0:01:22.11,Main,Boss,0,0,0,,What abilities do you have?\NWhat special traits do you have?
+Dialogue: 0,0:01:22.69,0:01:25.10,Main,Boss,0,0,0,,You're just an average, mediocre person.
+Dialogue: 0,0:01:25.10,0:01:26.50,Main,Boss,0,0,0,,A normal person!
+Dialogue: 0,0:01:26.50,0:01:30.48,Main,Boss,0,0,0,,Accepting reality and working hard \Nis your only path to success!
+Dialogue: 0,0:01:30.48,0:01:31.62,Main,Lin Ling,0,0,0,,But...
+Dialogue: 0,0:01:31.62,0:01:33.94,Main,Boss,0,0,0,,But what? No buts! Start over!
+Dialogue: 0,0:01:34.88,0:01:35.73,Main,Lin Ling,0,0,0,,But—
+Dialogue: 0,0:01:35.73,0:01:36.90,Main,Boss,0,0,0,,Stop talking!
+Dialogue: 0,0:01:36.90,0:01:38.03,Sign_Basic,Caption,0,0,0,,{\fad(425,0)\bord0\shad0\fs12\b1\frz6.363\pos(365.687,145.94)}Treeman Corporation\NMiss J
+Dialogue: 0,0:01:38.03,0:01:39.40,Main,Boss,0,0,0,,Go turn off the music!
+Dialogue: 0,0:01:40.19,0:01:44.32,Main,Boss,0,0,0,,Hello, Miss J. Yes, yes... Pardon?
+Dialogue: 0,0:01:45.08,0:01:46.81,Main,Boss,0,0,0,,You've already received the proposal?
+Dialogue: 0,0:01:46.81,0:01:50.19,Main,Boss,0,0,0,,Perhaps there was some mishap in the \Nprocess. Our internal operations haven't—
+Dialogue: 0,0:01:50.19,0:01:52.69,Main,Boss,0,0,0,,Hello? Miss J? Hello?
+Dialogue: 0,0:01:53.33,0:01:58.23,Main,Lin Ling,0,0,0,,But... Didn't you tell me last night to \Nsend the proposal to the client first?
+Dialogue: 0,0:01:58.82,0:02:04.57,Main,Boss,0,0,0,,You... Pack your stuff and get the hell out!
+Dialogue: 0,0:02:04.57,0:02:05.41,Main,Lin Ling,0,0,0,,Huh?
+Dialogue: 0,0:02:08.74,0:02:10.23,Main,Lin Ling,0,0,0,,Now that I think about it, yeah.
+Dialogue: 0,0:02:10.81,0:02:13.73,Main,Lin Ling,0,0,0,,This world looks like it's giving \Npeople the chance to become heroes,
+Dialogue: 0,0:02:14.23,0:02:18.86,Main,Lin Ling,0,0,0,,but for a regular person, \Nit's not easy to win someone's trust,
+Dialogue: 0,0:02:19.48,0:02:21.91,Main,Lin Ling,0,0,0,,let alone to be liked by \Na majority of people.
+Dialogue: 0,0:02:22.61,0:02:24.32,Italics,Moon (ad),0,0,0,,Hey, cheer up!
+Dialogue: 0,0:02:24.57,0:02:26.03,Main,Lin Ling,0,0,0,,Moon...
+Dialogue: 0,0:02:26.03,0:02:29.03,Italics,Moon (ad),0,0,0,,Being alive means experiencing \Nmany challenges,
+Dialogue: 0,0:02:29.03,0:02:31.79,Italics,Moon (ad),0,0,0,,but please don't lose faith!
+Dialogue: 0,0:02:31.79,0:02:33.60,Italics,Moon (ad),0,0,0,,Watch {\i0}True Love Recipe{\i1}!
+Dialogue: 0,0:02:33.60,0:02:36.53,Italics,Nice and Moon (ad),0,0,0,,Discover the secret to our perfect love!
+Dialogue: 0,0:02:36.53,0:02:40.82,Main,Lin Ling,0,0,0,,Ah, shit... Didn't I just make \Nthis promo video last month?
+Dialogue: 0,0:02:41.44,0:02:44.42,Main,Lin Ling,0,0,0,,Why did I have to write these damn \Nlines to hurt my own feelings?
+Dialogue: 0,0:02:44.42,0:02:47.28,Italics,Moon (ad),0,0,0,,Remember, tune in to our \Nshow with your lover!
+Dialogue: 0,0:02:47.28,0:02:49.15,Italics,Nice (ad),0,0,0,,Hey, have you got a house?
+Dialogue: 0,0:02:49.15,0:02:50.06,Main,Lin Ling,0,0,0,,No!
+Dialogue: 0,0:02:50.06,0:02:52.86,Italics,Nice (ad),0,0,0,,A lifelong companion is essential \Nfor a perfect family,
+Dialogue: 0,0:02:52.86,0:02:54.69,Italics,Nice (ad),0,0,0,,but you also need a stable abode.
+Dialogue: 0,0:02:55.11,0:02:58.53,Italics,Nice (ad),0,0,0,,Treeman Corporation, fulfilling the \Ndreams of every one of you who worries.
+Dialogue: 0,0:02:58.53,0:03:03.69,Italics,Nice (ad),0,0,0,,—you who worries—
+Dialogue: 0,0:03:04.60,0:03:06.82,Main,Lin Ling,0,0,0,,Enough, Nice!
+Dialogue: 0,0:03:06.82,0:03:10.01,Main,Lin Ling,0,0,0,,No matter how perfect you are right now, one \Nday you, too, will become old and ugly,
+Dialogue: 0,0:03:10.01,0:03:11.61,Main,Lin Ling,0,0,0,,and be replaced by someone else!
+Dialogue: 0,0:03:17.69,0:03:18.23,Main,Lin Ling,0,0,0,,Huh?
+Dialogue: 0,0:03:37.74,0:03:38.40,Main,Lin Ling,0,0,0,,Huh?
+Dialogue: 0,0:03:45.16,0:03:45.90,Main,Lin Ling,0,0,0,,W-Wait!
+Dialogue: 0,0:03:47.37,0:03:54.61,Italics,ad,0,0,0,,Treeman Corporation's Top Hero, Nice! \NPerfect— Nice— Endorsed by—
+Dialogue: 0,0:03:55.43,0:03:59.36,Main,Lin Ling,0,0,0,,C-Can't he fly? How did he just die?
+Dialogue: 0,0:03:59.66,0:04:00.85,Main,Man in black,0,0,0,,Miss J! Over there!
+Dialogue: 0,0:04:01.38,0:04:02.73,Main,Lin Ling,0,0,0,,I didn't do anything.
+Dialogue: 0,0:04:03.22,0:04:04.22,Main,Miss J,0,0,0,,Where's Nice?
+Dialogue: 0,0:04:05.29,0:04:06.20,Main,Miss J,0,0,0,,Below.
+Dialogue: 0,0:04:06.85,0:04:08.04,Main,Man in black A,0,0,0,,He really did fall to his death.
+Dialogue: 0,0:04:08.04,0:04:10.27,Main,Lin Ling,0,0,0,,He jumped off by himself! \NIt's got nothing to do with me!
+Dialogue: 0,0:04:10.27,0:04:11.05,Main,Miss J,0,0,0,,Take him!
+Dialogue: 0,0:04:11.05,0:04:13.40,Main,Lin Ling,0,0,0,,Wait, no, I'm not—
+Dialogue: 0,0:04:14.87,0:04:16.73,Main,Miss J,0,0,0,,Cancel all activities this week.
+Dialogue: 0,0:04:16.73,0:04:19.78,Main,Miss J,0,0,0,,Say that Nice is doing solitary training \Nto come up with new combat techniques.
+Dialogue: 0,0:04:21.63,0:04:26.94,Italics,Lin Ling,0,0,0,,It's not a dream? I really did \Nsee him jump with my own eyes?
+Dialogue: 0,0:04:26.94,0:04:28.03,Italics,Nice (ad),0,0,0,,Nice!
+Dialogue: 0,0:04:28.29,0:04:29.61,Main,Miss J,0,0,0,,Oh, you're finally awake.
+Dialogue: 0,0:04:30.55,0:04:32.11,Main,Miss J,0,0,0,,Someone pick him up.
+Dialogue: 0,0:04:32.11,0:04:33.83,Main,Lin Ling,0,0,0,,I can get up by myself!
+Dialogue: 0,0:04:33.83,0:04:40.03,Main,Lin Ling,0,0,0,,Miss J! I'm Lin Ling, the guy who sends \Nyou the advertisement proposals! Hero Ling!
+Dialogue: 0,0:04:41.58,0:04:43.21,Main,Miss J,0,0,0,,Who you are is of no importance.
+Dialogue: 0,0:04:43.21,0:04:45.96,Main,Miss J,0,0,0,,Tell me everything you saw and heard.
+Dialogue: 0,0:04:45.96,0:04:50.03,Main,Lin Ling,0,0,0,,He just walked right by me and jumped \Nright off. He didn't say a word.
+Dialogue: 0,0:04:50.69,0:04:51.34,Main,Miss J,0,0,0,,Nothing else?
+Dialogue: 0,0:04:51.34,0:04:52.25,Main,Lin Ling,0,0,0,,Nothing else.
+Dialogue: 0,0:04:52.25,0:04:52.71,Main,Lin Ling,0,0,0,,Oh yeah!
+Dialogue: 0,0:04:52.71,0:04:53.70,Main,Miss J,0,0,0,,Speak.
+Dialogue: 0,0:04:53.70,0:04:55.22,Main,Lin Ling,0,0,0,,He also did his signature pose.
+Dialogue: 0,0:04:58.39,0:05:00.32,Main,Miss J,0,0,0,,Hello, Mr. Shand. Yes.
+Dialogue: 0,0:05:02.50,0:05:04.28,Main,Miss J,0,0,0,,Give him a little time.
+Dialogue: 0,0:05:04.28,0:05:06.37,Main,Miss J,0,0,0,,Maybe he'll surprise us \Nwith something new.
+Dialogue: 0,0:05:07.04,0:05:08.03,Main,Miss J,0,0,0,,All right, yes.
+Dialogue: 0,0:05:08.03,0:05:09.02,Main,Lin Ling,0,0,0,,Nice died!
+Dialogue: 0,0:05:09.02,0:05:10.40,Italics,Shand,0,0,0,,What? Who died?
+Dialogue: 0,0:05:10.40,0:05:15.32,Main,Miss J,0,0,0,,Never mind, a fan just said they \Nmiss Nice so much they could die.
+Dialogue: 0,0:05:17.81,0:05:21.29,Italics,Shand,0,0,0,,Nice has been doing poorly \Never since that incident.
+Dialogue: 0,0:05:22.59,0:05:24.88,Italics,Shand,0,0,0,,We should just let him rest this time.
+Dialogue: 0,0:05:25.36,0:05:26.47,Main,Miss J,0,0,0,,Yes, boss.
+Dialogue: 0,0:05:26.97,0:05:30.73,Main,Lin Ling,0,0,0,,Miss, capturing me won't \Nbring him back to life.
+Dialogue: 0,0:05:30.73,0:05:33.78,Main,Miss J,0,0,0,,He's dead, yes, but our brains are alive.
+Dialogue: 0,0:05:33.78,0:05:36.17,Main,Miss J,0,0,0,,We'll come up with something.
+Dialogue: 0,0:05:38.05,0:05:43.11,Main,Miss J,0,0,0,,Don't you guys think \Nhe kind of looks like Nice?
+Dialogue: 0,0:05:43.56,0:05:44.46,Italics,Nice (ad),0,0,0,,Nice!
+Dialogue: 0,0:05:44.86,0:05:48.60,Main,Miss J,0,0,0,,From now on, you're Nice. \NMemorize these lines!
+Dialogue: 0,0:05:48.60,0:05:53.40,Main,Lin Ling,0,0,0,,G-Giving my all to chase perfection \Nhas nothing to do with rankings and—
+Dialogue: 0,0:05:53.40,0:05:56.13,Main,Miss J,0,0,0,,Mind your facial expressions \Nand show some confidence!
+Dialogue: 0,0:05:56.13,0:05:56.80,Main,Lin Ling,0,0,0,,I'm sorry!
+Dialogue: 0,0:05:56.80,0:05:59.40,Main,Miss J,0,0,0,,No apologizing! And no \Ndoubting yourself, either!
+Dialogue: 0,0:05:59.40,0:06:01.96,Main,Lin Ling,0,0,0,,Miss J, it's already been a few days.
+Dialogue: 0,0:06:01.96,0:06:04.00,Main,Lin Ling,0,0,0,,Have we found out why Nice jumped?
+Dialogue: 0,0:06:04.00,0:06:05.72,Main,Miss J,0,0,0,,Let me clear this up for you.
+Dialogue: 0,0:06:05.72,0:06:08.87,Main,Miss J,0,0,0,,Someone jumped because his boss put \Ntoo much pressure on him. This guy.
+Dialogue: 0,0:06:08.87,0:06:11.79,Main,Lin Ling,0,0,0,,What? But that's me!
+Dialogue: 0,0:06:11.79,0:06:13.59,Main,Lin Ling,0,0,0,,When did I volundie?!
+Dialogue: 0,0:06:13.59,0:06:15.89,Main,Miss J,0,0,0,,This news article has only one view.
+Dialogue: 0,0:06:15.89,0:06:18.78,Main,Miss J,0,0,0,,No one is going to care if \NLin Ling lived or died.
+Dialogue: 0,0:06:19.17,0:06:20.48,Main,Miss J,0,0,0,,What they really care about is...
+Dialogue: 0,0:06:20.48,0:06:22.33,Main,Crowd,0,0,0,,Nice! Nice! Nice!
+Dialogue: 0,0:06:22.33,0:06:25.66,Main,Lin Ling,0,0,0,,Wait, I'm not ready yet!
+Dialogue: 0,0:06:26.69,0:06:33.23,Main,Miss J,0,0,0,,Don't forget, it's the power of trust \Nthat changes and shapes the world.
+Dialogue: 0,0:06:35.40,0:06:37.44,Main,Female fan (runs up),0,0,0,,Nice!
+Dialogue: 0,0:06:40.61,0:06:42.41,Main,Lin Ling,0,0,0,,I-I-I'm not...
+Dialogue: 0,0:06:43.64,0:06:46.89,Main,Miss J,0,0,0,,If the believers say you're \NNice, then you're Nice.
+Dialogue: 0,0:06:46.89,0:06:48.25,Main,Miss J,0,0,0,,If they believe that you can do it,
+Dialogue: 0,0:06:48.25,0:06:49.43,Main,Miss J,0,0,0,,then you will be able to do it.
+Dialogue: 0,0:06:52.11,0:06:54.33,Main,Miss J,0,0,0,,As long as we package you flawlessly,
+Dialogue: 0,0:06:54.33,0:06:58.44,Main,Miss J,0,0,0,,then the signal that you are Nice will be\N reinforced, and will increase your Trust Value.
+Dialogue: 0,0:06:59.83,0:07:03.79,Main,Miss J,0,0,0,,The increase of your Trust Value will \Nalso cause physical changes in your body.
+Dialogue: 0,0:07:04.38,0:07:07.27,Main,Miss J,0,0,0,,And finally, you will become the real him.
+Dialogue: 0,0:07:07.91,0:07:10.27,Main,Lin Ling,0,0,0,,Whoa, the color of my eyes changed.
+Dialogue: 0,0:07:10.27,0:07:12.82,Main,Man in black B,0,0,0,,His hair and voice are identical to Nice!
+Dialogue: 0,0:07:12.82,0:07:14.73,Main,Miss J,0,0,0,,Don't celebrate just yet.
+Dialogue: 0,0:07:14.73,0:07:17.18,Main,Miss J,0,0,0,,Establishing trust requires \Nimmense amounts of effort,
+Dialogue: 0,0:07:17.18,0:07:20.29,Main,Miss J,0,0,0,,yet destroying it can take as \Nlittle as a flick of the finger.
+Dialogue: 0,0:07:20.29,0:07:22.17,Main,Lin Ling,0,0,0,,I never would've thought \Nthat I, an ordinary person,
+Dialogue: 0,0:07:22.17,0:07:25.37,Main,Lin Ling,0,0,0,,would one day become a hero \Nat the center of attention.
+Dialogue: 0,0:07:25.37,0:07:28.40,Main,Miss J,0,0,0,,Oh, don't forget that you haven't \Neven seen your girlfriend yet.
+Dialogue: 0,0:07:28.40,0:07:29.11,Main,Lin Ling,0,0,0,,Eh?
+Dialogue: 0,0:07:29.11,0:07:32.10,Italics,Moon (ad),0,0,0,,Being alive means experiencing \Nmany challenges,
+Dialogue: 0,0:07:32.10,0:07:34.45,Italics,Moon (ad),0,0,0,,but please don't lose faith!
+Dialogue: 0,0:07:34.45,0:07:36.37,Italics,Nice and Moon (ad),0,0,0,,Watch {\i1}True Love Recipe{\i0}!
+Dialogue: 0,0:07:36.37,0:07:39.19,Italics,Nice and Moon (ad),0,0,0,,Discover the secret to our perfect love!
+Dialogue: 0,0:07:39.63,0:07:43.32,Main,Reporter,0,0,0,,Moon, did you go visit Nice \Nwhen he was in solitary training?
+Dialogue: 0,0:07:43.32,0:07:47.82,Main,Moon,0,0,0,,No. Today is the first time I'm \Nseeing him in a long while.
+Dialogue: 0,0:07:48.15,0:07:51.48,Main,Lin Ling (Nice),0,0,0,,Moon is Nice's girlfriend. I can't—
+Dialogue: 0,0:07:51.48,0:07:52.96,Main,Miss J,0,0,0,,What are you going on about?
+Dialogue: 0,0:07:52.96,0:07:55.87,Main,Miss J,0,0,0,,Right now, you're Nice. \NNice's girlfriend is your girlfriend.
+Dialogue: 0,0:07:55.87,0:07:57.07,Main,Lin Ling (Nice),0,0,0,,No, no, no, no.
+Dialogue: 0,0:07:57.07,0:08:00.22,Main,Lin Ling (Nice),0,0,0,,What I mean is that Moon is the \None who understands Nice the most.
+Dialogue: 0,0:08:00.22,0:08:02.44,Main,Lin Ling (Nice),0,0,0,,She'll notice if even the \Ntiniest detail is amiss!
+Dialogue: 0,0:08:02.44,0:08:04.14,Main,Lin Ling (Nice),0,0,0,,And this show is being aired live!
+Dialogue: 0,0:08:04.14,0:08:06.08,Main,Man in black A,0,0,0,,Hey, what are you blushing about?
+Dialogue: 0,0:08:06.08,0:08:08.24,Main,Man in black A,0,0,0,,Are you nervous or excited?
+Dialogue: 0,0:08:09.01,0:08:11.40,Main,Lin Ling (Nice),0,0,0,,I— I do like Moon.
+Dialogue: 0,0:08:11.40,0:08:14.40,Main,Lin Ling (Nice),0,0,0,,But only as an idol's fan! \NI don't have any improper thoughts!
+Dialogue: 0,0:08:14.40,0:08:16.98,Main,Miss J,0,0,0,,Start acting like a man, \Nand get out right now!
+Dialogue: 0,0:08:24.34,0:08:25.57,Main,Lin Ling (Nice),0,0,0,,It's been a while.
+Dialogue: 0,0:08:26.79,0:08:27.93,Main,Lin Ling (Nice),0,0,0,,I trust you've been well?
+Dialogue: 0,0:08:29.19,0:08:34.25,Main,Reporter,0,0,0,,Wow! Nice arrives with a gorgeous \Npostmodern waltz turn.
+Dialogue: 0,0:08:34.25,0:08:38.73,Main,Reporter,0,0,0,,So elegant, so gentlemanly, and so perfect!
+Dialogue: 0,0:08:38.73,0:08:40.99,Main,Lin Ling,0,0,0,,{\i1}This is the first time \NI've seen her up close.
+Dialogue: 0,0:08:40.99,0:08:42.22,Main,Lin Ling,0,0,0,,{\i1}She's so beautiful.
+Dialogue: 0,0:08:42.79,0:08:46.04,Main,Lin Ling,0,0,0,,{\i1}Why isn't she responding? Did I overdo it?
+Dialogue: 0,0:08:47.77,0:08:49.07,Main,Lin Ling,0,0,0,,{\i1}She's reaching out her hand to me!
+Dialogue: 0,0:08:49.07,0:08:52.40,Main,Lin Ling,0,0,0,,{\i1}I'm... holding her hand!
+Dialogue: 0,0:08:53.54,0:08:55.79,Main,Director,0,0,0,,Okay! Hold still, you two! Makeup!
+Dialogue: 0,0:08:55.79,0:08:56.62,Main,MUA,0,0,0,,Ready!
+Dialogue: 0,0:08:56.62,0:08:57.31,Main,Director,0,0,0,,Backgrounds!
+Dialogue: 0,0:08:57.31,0:08:57.92,Main,Backgrounds guy,0,0,0,,Ready!
+Dialogue: 0,0:08:57.92,0:08:58.57,Main,Director,0,0,0,,Props!
+Dialogue: 0,0:08:58.57,0:08:59.27,Main,Props guy,0,0,0,,Ready!
+Dialogue: 0,0:08:59.27,0:09:00.02,Main,Director,0,0,0,,Sound!
+Dialogue: 0,0:09:00.02,0:09:01.23,Main,Sound guy,0,0,0,,Ready!
+Dialogue: 0,0:09:01.23,0:09:03.20,Main,Director,0,0,0,,Okay! Live broadcast in five! Ready!
+Dialogue: 0,0:09:03.86,0:09:09.13,Main,Director,0,0,0,,Five, four, three, two, one!
+Dialogue: 0,0:09:12.23,0:09:15.30,Main,Enlighter,0,0,0,,Welcome to {\i1}True Love Recipe{\i0}\Nat our live venue!
+Dialogue: 0,0:09:15.30,0:09:20.24,Main,Enlighter,0,0,0,,I'm your substitute host for today, \Nrank 249th hero in the Commission...
+Dialogue: 0,0:09:20.24,0:09:23.44,Main,Enlighter,0,0,0,,Eye of Truth, Enlighter!
+Dialogue: 0,0:09:23.44,0:09:25.89,Main,Miss J,0,0,0,,What's the situation? Why was the \Nhost changed at the last minute?
+Dialogue: 0,0:09:25.89,0:09:28.72,Main,Man in black A,0,0,0,,The original host was exposed by \NEnlighter as a fraud during a livestream.
+Dialogue: 0,0:09:28.72,0:09:29.38,Main,Man in black A,0,0,0,,He's already left.
+Dialogue: 0,0:09:29.38,0:09:30.53,Main,Miss J,0,0,0,,Then why didn't you tell me sooner?
+Dialogue: 0,0:09:30.53,0:09:32.08,Main,Man in black A,0,0,0,,It happened just a moment ago.
+Dialogue: 0,0:09:32.08,0:09:34.34,Main,Man in black A,0,0,0,,That's why Enlighter \Nbecame the substitute host.
+Dialogue: 0,0:09:34.82,0:09:38.31,Italics,Lin Ling,0,0,0,,This doesn't seem to match the \Nscript Miss J gave me before.
+Dialogue: 0,0:09:38.78,0:09:39.78,Italics,Lin Ling,0,0,0,,Eye of Truth?
+Dialogue: 0,0:09:40.73,0:09:43.94,Italics,Lin Ling,0,0,0,,Did he come here specifically to \Nexpose me? Has he already noticed?
+Dialogue: 0,0:09:44.34,0:09:46.60,Main,Enlighter,0,0,0,,Welcome, Nice, Moon.
+Dialogue: 0,0:09:47.12,0:09:49.05,Main,Enlighter,0,0,0,,This show is called {\i1}True Love Recipe{\i0}.
+Dialogue: 0,0:09:49.05,0:09:52.63,Main,Enlighter,0,0,0,,As the name suggests, behind every romance
+Dialogue: 0,0:09:52.63,0:09:55.03,Main,Enlighter,0,0,0,,lies hidden stories \Nnot known to outsiders.
+Dialogue: 0,0:09:55.61,0:09:58.82,Main,Miss J,0,0,0,,Contact the program production team and shut \Ndown this live broadcast immediately!
+Dialogue: 0,0:09:58.82,0:10:03.57,Main,Enlighter,0,0,0,,So, today, we'll test just how \Nmuch you understand each other.
+Dialogue: 0,0:10:03.91,0:10:07.64,Main,Enlighter,0,0,0,,Nice, how many total commercials \Nhas Moon starred in?
+Dialogue: 0,0:10:07.64,0:10:09.61,Main,Enlighter,0,0,0,,What is their total runtime?
+Dialogue: 0,0:10:09.92,0:10:12.07,Main,Miss J,0,0,0,,What kind of stupid, \Nnit-picky questions are those?!
+Dialogue: 0,0:10:12.07,0:10:13.78,Main,Miss J,0,0,0,,Is he asking for a fight or something?
+Dialogue: 0,0:10:13.78,0:10:16.96,Main,Man in black A,0,0,0,,We've just found out online that \NEnlighter seems to have been...
+Dialogue: 0,0:10:16.96,0:10:18.27,Main,Man in black A,0,0,0,,investigating Nice.
+Dialogue: 0,0:10:19.27,0:10:22.72,Main,Moon,0,0,0,,{\i1}This question... Even I \Nhaven't done the math...
+Dialogue: 0,0:10:23.27,0:10:25.84,Main,Enlighter,0,0,0,,Since your love is so perfect,
+Dialogue: 0,0:10:25.84,0:10:28.71,Main,Enlighter,0,0,0,,I'm sure you wouldn't forget such details.
+Dialogue: 0,0:10:30.07,0:10:33.42,Main,Lin Ling (Nice),0,0,0,,In total... 134 commercials in total.
+Dialogue: 0,0:10:33.42,0:10:33.95,Main,Enlighter,0,0,0,,Hm?
+Dialogue: 0,0:10:34.32,0:10:35.11,Main,Miss J,0,0,0,,Huh?
+Dialogue: 0,0:10:35.48,0:10:39.44,Main,Lin Ling (Nice),0,0,0,,Their total runtime is 285 \Nminutes and 48 seconds.
+Dialogue: 0,0:10:41.35,0:10:43.09,Italics,Enlighter,0,0,0,,I've investigated him for so long.
+Dialogue: 0,0:10:43.09,0:10:44.73,Italics,Enlighter,0,0,0,,He's definitely an actor.
+Dialogue: 0,0:10:44.73,0:10:47.61,Italics,Enlighter,0,0,0,,How is he able to respond to \Nmy questions so perfectly?
+Dialogue: 0,0:10:47.94,0:10:49.51,Main,Moon,0,0,0,,You actually remember?
+Dialogue: 0,0:10:49.51,0:10:50.73,Main,Lin Ling (Nice),0,0,0,,Of course.
+Dialogue: 0,0:10:51.82,0:10:53.14,Flashback,Lin Ling,0,0,0,,The inspiration
+Dialogue: 0,0:10:53.14,0:10:56.24,Flashback,Lin Ling,0,0,0,,behind this commercial is to show \NMoon's independence and confidence.
+Dialogue: 0,0:10:56.24,0:10:58.44,Flashback,Lin Ling,0,0,0,,We'll choose a more mature \Nlook for her costume—
+Dialogue: 0,0:10:58.44,0:11:00.90,Flashback,Boss,0,0,0,,Lin Ling! Who are you trying \Nto satisfy? Yourself?
+Dialogue: 0,0:11:00.90,0:11:03.90,Flashback,Boss,0,0,0,,She is Nice's girlfriend, not yours!
+Dialogue: 0,0:11:03.90,0:11:06.17,Flashback,Boss,0,0,0,,She doesn't need you to come \Nup with her public persona!
+Dialogue: 0,0:11:06.17,0:11:08.73,Main,Lin Ling (Nice),0,0,0,,Every single one of your \Ncommercials is a labor of love.
+Dialogue: 0,0:11:10.11,0:11:10.63,Main,Lin Ling (Nice),0,0,0,,Eh?
+Dialogue: 0,0:11:11.53,0:11:15.01,Main,Enlighter,0,0,0,,For the second stage, let us play a game.
+Dialogue: 0,0:11:15.66,0:11:17.84,Main,Enlighter,0,0,0,,Truth or dare?
+Dialogue: 0,0:11:17.84,0:11:18.99,Main,Miss J,0,0,0,,What is this now?!
+Dialogue: 0,0:11:18.99,0:11:20.78,Main,Man in black A,0,0,0,,It looks like a lie detector.
+Dialogue: 0,0:11:20.78,0:11:24.73,Main,Enlighter,0,0,0,,Honesty is one of the most important \Nqualities in maintaining a romantic relationship.
+Dialogue: 0,0:11:25.49,0:11:27.89,Main,Enlighter,0,0,0,,So, tell me, Nice.
+Dialogue: 0,0:11:27.89,0:11:31.28,Main,Enlighter,0,0,0,,Is Moon really your girlfriend?
+Dialogue: 0,0:11:32.09,0:11:34.20,Main,Enlighter,0,0,0,,Your perfection is just fake packaging,
+Dialogue: 0,0:11:34.20,0:11:37.37,Main,Enlighter,0,0,0,,so your relationship with \NMoon is also fake.
+Dialogue: 0,0:11:37.37,0:11:39.61,Main,Enlighter,0,0,0,,If you dare say yes, you'd be lying.
+Dialogue: 0,0:11:40.57,0:11:44.07,Italics,Lin Ling,0,0,0,,Crap! It looks like he's already \Nfigured out I'm a fake.
+Dialogue: 0,0:11:44.07,0:11:46.21,Italics,Lin Ling,0,0,0,,He set this whole thing up on purpose!
+Dialogue: 0,0:11:46.21,0:11:49.67,Italics,Lin Ling,0,0,0,,If I answer in place of Nice that \NMoon is my girlfriend,
+Dialogue: 0,0:11:49.67,0:11:51.96,Italics,Lin Ling,0,0,0,,that will definitely set \Noff the lie detector.
+Dialogue: 0,0:11:51.96,0:11:55.40,Italics,Lin Ling,0,0,0,,But I'll also be questioned if I \Ndon't confirm our relationship.
+Dialogue: 0,0:11:55.40,0:11:58.36,Italics,Lin Ling,0,0,0,,My true identity will be \Nfound out either way.
+Dialogue: 0,0:11:58.36,0:12:00.11,Italics,Lin Ling,0,0,0,,What do I do?
+Dialogue: 0,0:12:00.11,0:12:02.84,Main,Enlighter,0,0,0,,Why are you hesitating on \Nsuch a simple question?
+Dialogue: 0,0:12:10.46,0:12:12.15,Main,Lin Ling (Nice),0,0,0,,Moon...
+Dialogue: 0,0:12:14.87,0:12:16.19,Main,Lin Ling (Nice),0,0,0,,is not my girlfriend.
+Dialogue: 0,0:12:17.63,0:12:18.23,Main,Audience,0,0,0,,Huh?
+Dialogue: 0,0:12:18.23,0:12:19.67,Main,Audience,0,0,0,,What is he saying?
+Dialogue: 0,0:12:19.67,0:12:20.78,Main,Audience,0,0,0,,What's wrong with Nice?
+Dialogue: 0,0:12:22.19,0:12:23.61,Main,Enlighter,0,0,0,,As I expected!
+Dialogue: 0,0:12:23.61,0:12:27.07,Main,Enlighter,0,0,0,,The perfect hero is not perfect! \NNice, you're actually—
+Dialogue: 0,0:12:27.07,0:12:28.47,Main,Lin Ling (Nice),0,0,0,,Actually, Moon has always been...
+Dialogue: 0,0:12:32.05,0:12:33.70,Main,Lin Ling (Nice),0,0,0,,my goddess.
+Dialogue: 0,0:12:37.74,0:12:38.93,Italics,Lin Ling,0,0,0,,I don't know when it started,
+Dialogue: 0,0:12:39.41,0:12:42.32,Italics,Lin Ling,0,0,0,,but Moon became\Nan indispensable part of my life.
+Dialogue: 0,0:12:42.32,0:12:45.53,Flashback_Italics,Moon (screen),0,0,0,,People who have dreams sparkle with light.
+Dialogue: 0,0:12:45.53,0:12:48.69,Flashback_Italics,Moon (screen),0,0,0,,Be the best version of yourself. \NBelieve in yourself.
+Dialogue: 0,0:12:48.69,0:12:50.09,Flashback_Italics,Moon (screen),0,0,0,,You can do it!
+Dialogue: 0,0:12:50.09,0:12:51.40,Italics,Lin Ling,0,0,0,,{\i1}She gave me encouragement.
+Dialogue: 0,0:12:53.78,0:12:55.24,Italics,Lin Ling,0,0,0,,{\i1}She gave me hope.
+Dialogue: 0,0:12:57.36,0:13:00.90,Italics,Lin Ling,0,0,0,,{\i1}Hope that I could become outstanding. \NHope that I could become a hero...
+Dialogue: 0,0:13:02.01,0:13:02.90,Italics,Lin Ling,0,0,0,,{\i1}by her side...
+Dialogue: 0,0:13:04.04,0:13:05.43,Italics,Lin Ling,0,0,0,,{\i1}protecting her.
+Dialogue: 0,0:13:09.40,0:13:10.81,Main,Enlighter,0,0,0,,It's all...
+Dialogue: 0,0:13:10.81,0:13:11.90,Main,Enlighter,0,0,0,,true?
+Dialogue: 0,0:13:11.90,0:13:14.09,Main,Netizens,0,0,0,,Wow, this is too sweet!
+Dialogue: 0,0:13:14.09,0:13:15.82,Main,Netizens,0,0,0,,This is true mutual love!
+Dialogue: 0,0:13:15.82,0:13:18.65,Main,Netizens,0,0,0,,So the reason Nice became a hero \Nwas to protect Moon?
+Dialogue: 0,0:13:18.65,0:13:20.53,Main,Netizens,0,0,0,,Become the best versions of yourselves!
+Dialogue: 0,0:13:20.53,0:13:23.19,Main,Netizens,0,0,0,,Together! Together! Together!
+Dialogue: 0,0:13:23.19,0:13:24.97,Main,Enlighter,0,0,0,,Don't get complacent just yet!
+Dialogue: 0,0:13:24.97,0:13:26.81,Main,Enlighter,0,0,0,,There's still a third \Nstage you have to pass!
+Dialogue: 0,0:13:37.36,0:13:39.19,Main,Lin Ling (Nice),0,0,0,,It can't be...
+Dialogue: 0,0:13:44.57,0:13:45.95,Italics,Lin Ling,0,0,0,,{\i1}Boss?!
+Dialogue: 0,0:13:45.95,0:13:48.27,Main,Enlighter,0,0,0,,He was once an entrepreneur,
+Dialogue: 0,0:13:48.27,0:13:52.39,Main,Enlighter,0,0,0,,but now he's been pushed into \Na corner like a trapped beast.
+Dialogue: 0,0:13:52.39,0:13:57.07,Main,Enlighter,0,0,0,,He owes all of this to you, Nice.
+Dialogue: 0,0:13:57.40,0:13:59.86,Italics,Lin Ling,0,0,0,,{\i1}I can't let him recognize me.{\i1}
+Dialogue: 0,0:13:59.86,0:14:00.77,Main,Miss J,0,0,0,,Who is this?
+Dialogue: 0,0:14:00.77,0:14:03.19,Main,Man in black A,0,0,0,,It looks like the advertisement \Nexec we just terminated.
+Dialogue: 0,0:14:03.19,0:14:09.16,Main,Enlighter,0,0,0,,Nice, your entire hero persona is a \Nproduct of his team's commercials.
+Dialogue: 0,0:14:09.16,0:14:11.95,Main,Enlighter,0,0,0,,Not only that, but you've \Ndriven him to bankruptcy,
+Dialogue: 0,0:14:11.95,0:14:15.90,Main,Enlighter,0,0,0,,and even drove a young employee, \NLin Ling, to commit suicide!
+Dialogue: 0,0:14:16.55,0:14:19.65,Main,Lin Ling,0,0,0,,{\i1}So that one click on the news \Narticle was your contribution!
+Dialogue: 0,0:14:24.76,0:14:26.78,Main,Boss,0,0,0,,When are you going to pay me?
+Dialogue: 0,0:14:26.78,0:14:27.61,Main,Enlighter,0,0,0,,Huh?
+Dialogue: 0,0:14:28.28,0:14:32.03,Main,Boss,0,0,0,,Nice... When are you going to pay me?!
+Dialogue: 0,0:14:32.03,0:14:34.19,Main,Miss J,0,0,0,,We've terminated our contract! \NWhat is there to pay you?!
+Dialogue: 0,0:14:34.19,0:14:38.40,Main,Boss,0,0,0,,All these years, you've cost me so much \Nmoney with your constant revisions and changes,
+Dialogue: 0,0:14:38.40,0:14:41.20,Main,Boss,0,0,0,,and each time you promised to \Npay extra, but you never paid!
+Dialogue: 0,0:14:41.20,0:14:43.29,Main,Enlighter,0,0,0,,Nice, you and your team are a \Nbunch of exploitative assholes
+Dialogue: 0,0:14:43.29,0:14:45.25,Main,Enlighter,0,0,0,,who use cheap labor for \Nyour own fame and profit—
+Dialogue: 0,0:14:45.25,0:14:45.90,Main,Boss,0,0,0,,Out of my way!
+Dialogue: 0,0:14:46.77,0:14:48.17,Main,Live audience,0,0,0,,What is this guy doing here?
+Dialogue: 0,0:14:48.17,0:14:50.57,Main,Live audience,0,0,0,,First running around on stage, and \Nnow being sent flying...
+Dialogue: 0,0:14:50.57,0:14:52.58,Main,Live audience,0,0,0,,No wonder he's ranked 250th.
+Dialogue: 0,0:14:52.58,0:14:58.58,Main,Enlighter,0,0,0,,You idiots, I'm rank 249! 249!
+Dialogue: 0,0:14:59.03,0:15:02.90,Main,Enlighter,0,0,0,,Nice, this isn't over!
+Dialogue: 0,0:15:04.71,0:15:07.74,Main,Boss,0,0,0,,I can't go out of business. \NI don't want to go out of business!
+Dialogue: 0,0:15:08.32,0:15:11.28,Main,Boss,0,0,0,,You owe me a final payment! Pay me!
+Dialogue: 0,0:15:10.40,0:15:11.15,Sign_Basic,Sign,0,0,0,,{\fad(50,0)\an8\fnTimes New Roman\b1\c&H281C21&\3c&HBC80AB&\shad0\pos(320,42)}One more revision
+Dialogue: 0,0:15:18.78,0:15:20.07,Main,Moon,0,0,0,,It's Fear!
+Dialogue: 0,0:15:21.04,0:15:22.07,Main,Lin Ling (Nice),0,0,0,,Fear?
+Dialogue: 0,0:15:22.79,0:15:25.53,Main,Moon,0,0,0,,Trust and Fear are two opposing forces.
+Dialogue: 0,0:15:27.03,0:15:28.19,Main,Moon,0,0,0,,Now, he's just...
+Dialogue: 0,0:15:28.98,0:15:32.31,Main,Moon,0,0,0,,a complete monster.
+Dialogue: 0,0:15:38.16,0:15:39.75,Main,Man in black A,0,0,0,,Miss J! Lin's—I mean,
+Dialogue: 0,0:15:39.75,0:15:42.83,Main,Man in black A,0,0,0,,Nice's new combat techniques are getting \Nan amazing response from the fans!
+Dialogue: 0,0:15:42.83,0:15:43.74,Main,Miss J,0,0,0,,Excellent!
+Dialogue: 0,0:15:43.74,0:15:45.32,Main,Miss J,0,0,0,,A perfect comeback!
+Dialogue: 0,0:15:47.30,0:15:50.36,Italics,Lin Ling (Nice),0,0,0,,So this is what it feels like to be a hero.
+Dialogue: 0,0:15:51.50,0:15:54.63,Main,Boss,0,0,0,,Overtime, pay cuts, layoffs... Fine.
+Dialogue: 0,0:15:54.63,0:15:56.28,Main,Boss,0,0,0,,But the company can't go out of business!
+Dialogue: 0,0:15:56.28,0:15:59.19,Main,Boss,0,0,0,,This is my career! My life savings!
+Dialogue: 0,0:15:59.19,0:16:02.14,Main,Boss,0,0,0,,It's mine! It's all mine!
+Dialogue: 0,0:16:02.14,0:16:02.90,Main,Lin Ling (Nice),0,0,0,,Enough!
+Dialogue: 0,0:16:08.71,0:16:09.86,Main,Lin Ling (Nice),0,0,0,,Calm yourself.
+Dialogue: 0,0:16:10.72,0:16:15.71,Main,Boss,0,0,0,,Calm myself? You've never run a company. \NHow would you know how it feels?
+Dialogue: 0,0:16:15.71,0:16:18.75,Main,Boss,0,0,0,,Getting rejected from projects, \Nclients not paying up,
+Dialogue: 0,0:16:18.75,0:16:20.32,Main,Boss,0,0,0,,employees slacking off...
+Dialogue: 0,0:16:20.32,0:16:23.72,Main,Boss,0,0,0,,Loafing around at work, \Nthen trying to sue me?
+Dialogue: 0,0:16:28.02,0:16:30.83,Main,Boss,0,0,0,,Lay all of them off!
+Dialogue: 0,0:16:30.83,0:16:34.65,Main,Boss,0,0,0,,Only when they lose something will \Nthey finally learn to appreciate it!
+Dialogue: 0,0:16:35.21,0:16:39.30,Main,Boss,0,0,0,,It's thanks to the employees' fear of being \Nlaid off that I've been granted new powers!
+Dialogue: 0,0:16:39.30,0:16:41.63,Main,Boss,0,0,0,,Powers like I've never had before!
+Dialogue: 0,0:16:42.56,0:16:47.36,Main,Boss,0,0,0,,And then, a light appeared in front of me.
+Dialogue: 0,0:16:47.36,0:16:51.57,Main,Boss,0,0,0,,One that enabled me to truly control the \Ndestructive powers brought about by Fear!
+Dialogue: 0,0:16:56.87,0:17:01.98,Main,Boss,0,0,0,,Keep spreading, Fear!
+Dialogue: 0,0:17:05.28,0:17:06.33,Main,Lin Ling (Nice),0,0,0,,What is this?
+Dialogue: 0,0:17:06.33,0:17:06.98,Main,Moon,0,0,0,,Termination letters!
+Dialogue: 0,0:17:07.50,0:17:10.90,Main,Moon,0,0,0,,He's trying to use termination letters \Nto absorb more power from Fear.
+Dialogue: 0,0:17:10.90,0:17:12.53,Main,Lin Ling (Nice),0,0,0,,We must finish this quickly!
+Dialogue: 0,0:17:12.53,0:17:16.03,Main,Lin Ling,0,0,0,,{\i1}It'll be fine. I'm Nice right now! I can win!
+Dialogue: 0,0:17:25.33,0:17:27.28,Main,Lin Ling (Nice),0,0,0,,He got stronger after absorbing Fear!
+Dialogue: 0,0:17:40.69,0:17:43.44,Main,Lin Ling,0,0,0,,{\i1}What do I do? I've used up all \Nthe techniques I've trained.
+Dialogue: 0,0:17:43.44,0:17:44.87,Main,Lin Ling,0,0,0,,{\i1}What do I do next?
+Dialogue: 0,0:17:48.73,0:17:52.82,Main,Boss,0,0,0,,You're out of time. Deadline!
+Dialogue: 0,0:17:54.94,0:17:56.11,Main,Miss J,0,0,0,,Nice!
+Dialogue: 0,0:18:03.04,0:18:04.83,Main,Lin Ling (Nice),0,0,0,,Why can't I beat him?
+Dialogue: 0,0:18:06.25,0:18:09.19,Main,Lin Ling (Nice),0,0,0,,I've already become the hero who \Nlives in everyone's hearts.
+Dialogue: 0,0:18:11.42,0:18:12.34,Italics,Lin Ling,0,0,0,,{\i1}Really?{\i1}
+Dialogue: 0,0:18:13.61,0:18:14.87,Italics,Lin Ling,0,0,0,,{\i1}Can I really do it?{\i1}
+Dialogue: 0,0:18:15.48,0:18:19.13,Flashback,Boss,0,0,0,,Impossible! Look at you! \NWhat is noteworthy about you?
+Dialogue: 0,0:18:19.13,0:18:21.73,Flashback,Boss,0,0,0,,What abilities do you have? What \Nspecial traits do you have?
+Dialogue: 0,0:18:21.73,0:18:23.61,Flashback,Boss,0,0,0,,You're just an average, mediocre person.
+Dialogue: 0,0:18:23.61,0:18:25.24,Flashback,Boss,0,0,0,,A normal person!
+Dialogue: 0,0:18:25.24,0:18:29.73,Flashback,Boss,0,0,0,,Accepting reality and working hard \Nis your only path to success!
+Dialogue: 0,0:18:39.17,0:18:40.19,Main,Moon,0,0,0,,Lin Ling!
+Dialogue: 0,0:18:40.19,0:18:43.15,Main,Moon,0,0,0,,People who have dreams sparkle with light.
+Dialogue: 0,0:18:43.65,0:18:46.57,Main,Moon,0,0,0,,Be the best version of yourself. \NBelieve in yourself.
+Dialogue: 0,0:18:46.91,0:18:48.07,Main,Moon,0,0,0,,You can do it!
+Dialogue: 0,0:18:48.78,0:18:49.52,Main,Lin Ling,0,0,0,,That's right.
+Dialogue: 0,0:18:50.36,0:18:52.46,Main,Lin Ling,0,0,0,,I believe I can become outstanding.
+Dialogue: 0,0:18:53.08,0:18:55.66,Main,Lin Ling,0,0,0,,I believe that one day,
+Dialogue: 0,0:18:56.17,0:18:58.57,Main,Lin Ling,0,0,0,,I'll be able to protect those \Nwho are worth protecting.
+Dialogue: 0,0:19:03.85,0:19:04.94,Main,Lin Ling,0,0,0,,I believe...
+Dialogue: 0,0:19:05.85,0:19:08.32,Main,Lin Ling,0,0,0,,that in this world where \Nheroes are forged by trust,
+Dialogue: 0,0:19:09.19,0:19:11.19,Main,Lin Ling,0,0,0,,even a nobody
+Dialogue: 0,0:19:11.63,0:19:16.36,Main,Lin Ling,0,0,0,,has the possibility of becoming a hero.
+Dialogue: 0,0:19:48.32,0:19:52.36,Italics - Top,News (OBTV),0,0,0,,According to reports, last week's incident \Nat the {\i0}True Love Recipe{\i1} live venue
+Dialogue: 0,0:19:49.36,0:19:52.36,Sign_Basic,Caption,0,0,0,,{\fad(1250,0)\an1\fnArial\b1\fs16\shad0\3c&H5B5A9B&\pos(82,260)}Perfect Hero Targeted in Terrorist Attack
+Dialogue: 0,0:19:50.28,0:19:52.36,Sign_Basic,Caption,0,0,0,,{\fad(1825,0)\fs10\fnArial\b1\shad0\an1\fscx80\3c&H372B7C&\pos(96,310)}"Perfect Hero" Nice targeted {\3c&H3D316C&}in terrorist attack at live{\3c&H3A344E&} broadcast venue, {\3c&H2B2730&}attackers suspected to be Spotlight Organization members.
+Dialogue: 0,0:19:52.36,0:19:54.44,Italics - Top,News (OBTV),0,0,0,,was an organized terrorist attack.
+Dialogue: 0,0:19:54.44,0:19:58.71,Italics - Top,News (OBTV),0,0,0,,The Commission has found a Fear \NValue amplifier on the attacker.
+Dialogue: 0,0:19:58.71,0:20:00.44,Italics - Top,News (OBTV),0,0,0,,These devices were previously seen
+Dialogue: 0,0:20:00.44,0:20:03.41,Italics - Top,News (OBTV),0,0,0,,in multiple attacks orchestrated \Nby the Spotlight Organization.
+Dialogue: 0,0:20:04.09,0:20:07.41,Main,Miss J,0,0,0,,I didn't expect your popularity to \Nincrease so much from this incident.
+Dialogue: 0,0:20:07.41,0:20:09.15,Main,Miss J,0,0,0,,Looks like you're \Npretty fit for this role.
+Dialogue: 0,0:20:09.70,0:20:13.23,Main,Lin Ling (Nice),0,0,0,,I originally thought that all I had \Nto do was to play the part of Nice.
+Dialogue: 0,0:20:13.58,0:20:17.00,Main,Lin Ling (Nice),0,0,0,,Then I realized at that moment \Nthat what you said was right.
+Dialogue: 0,0:20:18.01,0:20:21.25,Main,Lin Ling (Nice),0,0,0,,Right now, I am Nice.
+Dialogue: 0,0:20:21.25,0:20:24.55,Main,Miss J,0,0,0,,If that's the case, then I \Ncan finally send you home.
+Dialogue: 0,0:20:25.33,0:20:26.69,Main,Lin Ling (Nice),0,0,0,,By which you mean...
+Dialogue: 0,0:20:27.74,0:20:29.28,Main,Miss J,0,0,0,,Hero Tower.
+Dialogue: 0,0:20:38.29,0:20:40.98,Main,Miss J,0,0,0,,Residence distribution is \Ndecided by heroes' rankings.
+Dialogue: 0,0:20:41.31,0:20:43.65,Main,Miss J,0,0,0,,The higher your ranking, \Nthe higher the floor.
+Dialogue: 0,0:20:45.85,0:20:49.72,Main,Miss J,0,0,0,,How is it? Isn't the view nice from here?
+Dialogue: 0,0:20:50.27,0:20:53.73,Main,Lin Ling (Nice),0,0,0,,Miss J, have you found \Nout his reason for suicide?
+Dialogue: 0,0:20:54.97,0:20:56.48,Main,Miss J,0,0,0,,It was his own choice.
+Dialogue: 0,0:20:57.48,0:21:00.27,Main,Miss J,0,0,0,,You, too, will be in the same \Nposition as him one day.
+Dialogue: 0,0:21:01.11,0:21:02.37,Main,Miss J,0,0,0,,You'll be faced with a choice.
+Dialogue: 0,0:21:05.98,0:21:09.48,Main,Miss J,0,0,0,,Good night. Enjoy everything \Nthat belongs to you.
+Dialogue: 0,0:21:10.07,0:21:12.73,Main,Lin Ling (Nice),0,0,0,,Damn, now this is a big house!
+Dialogue: 0,0:21:13.82,0:21:15.72,Main,Lin Ling (Nice),0,0,0,,This statue is in pretty poor taste.
+Dialogue: 0,0:21:16.34,0:21:17.27,Main,Lin Ling (Nice),0,0,0,,Where's the bed?
+Dialogue: 0,0:21:18.10,0:21:19.33,Main,Lin Ling (Nice),0,0,0,,Here it is.
+Dialogue: 0,0:21:20.85,0:21:22.15,Main,Lin Ling (Nice),0,0,0,,I'm so sleepy.
+Dialogue: 0,0:21:24.49,0:21:26.65,Main,Lin Ling (Nice),0,0,0,,So comfortable.
+Dialogue: 0,0:21:28.36,0:21:29.15,Main,Lin Ling (Nice),0,0,0,,Huh?
+Dialogue: 0,0:21:29.50,0:21:32.23,Main,Lin Ling (Nice),0,0,0,,Why is Moon here?
+Dialogue: 0,0:21:32.95,0:21:36.29,Main,Lin Ling (Nice),0,0,0,,Oh, right. She and Nice had been \Nliving together for a long time now.
+
+ 
